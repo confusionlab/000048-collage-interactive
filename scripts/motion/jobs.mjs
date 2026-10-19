@@ -1,0 +1,16 @@
+const root = 'assets/characters/char-001';
+export const model = 'fal-ai/kling-video/o3/pro/reference-to-video';
+export const identity = `${root}/references/identity-original.png`;
+const endpoint = name => `${root}/endpoints/${name}.png`;
+const base = 'One continuous shot of the exact man in @Image1. Preserve his facial profile, short black hair, black leather jacket over a black shirt, very wide black trousers and black leather shoes throughout. Detailed natural face, coordinated anatomy, restrained photographic texture. Fixed camera and lens, full body visible with generous margins, plain off-white background, constant scale and soft light. No cuts, zooms, outfit changes, face distortion or extra limbs. Do not add film damage or heavy grain. ';
+const job = (id,start,end,duration,action) => ({id,start:endpoint(start),end:endpoint(end),duration,prompt:base+action});
+export const jobs = [
+ job('walk-left','walk-contact-reference','walk-contact-reference',5,'Walk naturally towards the left for several complete strides. Walking-in-place treadmill framing, with coherent backward stance-foot motion and natural heel contact, weight transfer, arm swing and jacket movement. Match the starting gait phase again at the ending frame. Do not freeze between steps.'),
+ job('stand-left','stand-left','stand-left',3,'Stand relaxed facing left. Subtle breathing and natural tiny posture adjustments. Feet remain planted. Begin and finish in the supplied neutral pose.'),
+ job('look-left','stand-left','stand-left',5,'From standing left, gently turn the head and shoulders towards the camera, pause curiously, look slightly away, and settle into the initial left-facing standing posture. Keep both feet planted.'),
+ job('turn-left-right','stand-left','stand-right',4,'Start standing facing left. Shift weight onto one foot and take small coordinated pivot steps to turn 180 degrees, passing through a three-quarter and frontal view. Finish standing facing right. Feet pivot and step rather than sliding. Keep the same face and clothes.'),
+ job('start-left','stand-left','walk-contact-reference',3,'Begin standing left. Shift weight, lean very slightly, initiate a natural walk, and finish in the supplied walking contact pose. Keep fixed treadmill framing with natural stance-foot travel.'),
+ job('stop-left','walk-contact-reference','stand-left',3,'Start in the walking contact pose facing left, take a final decelerating step and naturally settle into relaxed standing. Preserve weight and foot contact.'),
+ job('lift-left','stand-left','float-three-quarter',4,'Start grounded facing left. Gravity gently releases: heels rise, knees soften, chest opens, arms drift slightly outwards and down, and the head tips back. Float into the supplied suspended posture, slowly rotating the body to match its three-quarter view. No jump, rigid slide, sudden acceleration or camera movement.'),
+ job('float','float-three-quarter','float-three-quarter',5,'Remain suspended in zero gravity. Gentle asynchronous movement of wrists, arms, shoulders, knees and ankles; soft breathing and slow relaxed body sway. Match the starting suspended pose and movement direction at the end. No walking, flapping or ground contact.')
+];

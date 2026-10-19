@@ -1,0 +1,437 @@
+{
+  "version": 2,
+  "width": 768,
+  "height": 768,
+  "frameCount": 34,
+  "defaultFps": 6,
+  "durationSeconds": 1.36,
+  "stridePixels": 1029.5890232852792,
+  "sourceFps": 25,
+  "sourceStartFrame": 104,
+  "sourceEndFrameExclusive": 138,
+  "groundY": 662,
+  "keyFrames": [
+    0,
+    6,
+    11,
+    17,
+    23,
+    28
+  ],
+  "source": {
+    "title": "Side View of a Man Running at a Track",
+    "creator": "KoolShooters",
+    "url": "https://www.pexels.com/video/side-view-of-a-man-running-at-a-track-8533913/",
+    "license": "https://www.pexels.com/license/"
+  },
+  "frames": [
+    {
+      "file": "run-01.png",
+      "timeSeconds": 0.0,
+      "rootX": 0.0,
+      "bounds": [
+        182,
+        70,
+        483,
+        656
+      ],
+      "sourceFrame": 104
+    },
+    {
+      "file": "run-02.png",
+      "timeSeconds": 0.04,
+      "rootX": 29.79808228040355,
+      "bounds": [
+        203,
+        74,
+        482,
+        656
+      ],
+      "sourceFrame": 105
+    },
+    {
+      "file": "run-03.png",
+      "timeSeconds": 0.08,
+      "rootX": 59.62549473148721,
+      "bounds": [
+        223,
+        75,
+        488,
+        649
+      ],
+      "sourceFrame": 106
+    },
+    {
+      "file": "run-04.png",
+      "timeSeconds": 0.12,
+      "rootX": 89.48223735325098,
+      "bounds": [
+        243,
+        77,
+        495,
+        653
+      ],
+      "sourceFrame": 107
+    },
+    {
+      "file": "run-05.png",
+      "timeSeconds": 0.16,
+      "rootX": 119.36831014569492,
+      "bounds": [
+        230,
+        74,
+        501,
+        656
+      ],
+      "sourceFrame": 108
+    },
+    {
+      "file": "run-06.png",
+      "timeSeconds": 0.2,
+      "rootX": 149.28371310881892,
+      "bounds": [
+        201,
+        68,
+        499,
+        655
+      ],
+      "sourceFrame": 109
+    },
+    {
+      "file": "run-07.png",
+      "timeSeconds": 0.24,
+      "rootX": 179.22844624262325,
+      "bounds": [
+        177,
+        62,
+        509,
+        655
+      ],
+      "sourceFrame": 110
+    },
+    {
+      "file": "run-08.png",
+      "timeSeconds": 0.28,
+      "rootX": 209.20250954710764,
+      "bounds": [
+        157,
+        56,
+        498,
+        656
+      ],
+      "sourceFrame": 111
+    },
+    {
+      "file": "run-09.png",
+      "timeSeconds": 0.32,
+      "rootX": 239.20590302227208,
+      "bounds": [
+        142,
+        52,
+        491,
+        654
+      ],
+      "sourceFrame": 112
+    },
+    {
+      "file": "run-10.png",
+      "timeSeconds": 0.36,
+      "rootX": 269.23862666811664,
+      "bounds": [
+        128,
+        48,
+        500,
+        641
+      ],
+      "sourceFrame": 113
+    },
+    {
+      "file": "run-11.png",
+      "timeSeconds": 0.4,
+      "rootX": 299.30068048464153,
+      "bounds": [
+        115,
+        46,
+        518,
+        631
+      ],
+      "sourceFrame": 114
+    },
+    {
+      "file": "run-12.png",
+      "timeSeconds": 0.44,
+      "rootX": 329.39206447184637,
+      "bounds": [
+        110,
+        42,
+        535,
+        631
+      ],
+      "sourceFrame": 115
+    },
+    {
+      "file": "run-13.png",
+      "timeSeconds": 0.48,
+      "rootX": 359.5127786297315,
+      "bounds": [
+        104,
+        44,
+        541,
+        631
+      ],
+      "sourceFrame": 116
+    },
+    {
+      "file": "run-14.png",
+      "timeSeconds": 0.52,
+      "rootX": 389.6628229582968,
+      "bounds": [
+        108,
+        44,
+        534,
+        636
+      ],
+      "sourceFrame": 117
+    },
+    {
+      "file": "run-15.png",
+      "timeSeconds": 0.56,
+      "rootX": 419.8421974575422,
+      "bounds": [
+        118,
+        50,
+        521,
+        647
+      ],
+      "sourceFrame": 118
+    },
+    {
+      "file": "run-16.png",
+      "timeSeconds": 0.6,
+      "rootX": 450.0509021274676,
+      "bounds": [
+        132,
+        57,
+        499,
+        641
+      ],
+      "sourceFrame": 119
+    },
+    {
+      "file": "run-17.png",
+      "timeSeconds": 0.64,
+      "rootX": 480.2889369680733,
+      "bounds": [
+        156,
+        61,
+        483,
+        647
+      ],
+      "sourceFrame": 120
+    },
+    {
+      "file": "run-18.png",
+      "timeSeconds": 0.68,
+      "rootX": 510.5563019793589,
+      "bounds": [
+        181,
+        66,
+        478,
+        651
+      ],
+      "sourceFrame": 121
+    },
+    {
+      "file": "run-19.png",
+      "timeSeconds": 0.72,
+      "rootX": 540.852997161325,
+      "bounds": [
+        206,
+        66,
+        477,
+        649
+      ],
+      "sourceFrame": 122
+    },
+    {
+      "file": "run-20.png",
+      "timeSeconds": 0.76,
+      "rootX": 571.179022513971,
+      "bounds": [
+        229,
+        65,
+        481,
+        650
+      ],
+      "sourceFrame": 123
+    },
+    {
+      "file": "run-21.png",
+      "timeSeconds": 0.8,
+      "rootX": 601.5343780372973,
+      "bounds": [
+        246,
+        62,
+        471,
+        647
+      ],
+      "sourceFrame": 124
+    },
+    {
+      "file": "run-22.png",
+      "timeSeconds": 0.84,
+      "rootX": 631.9190637313036,
+      "bounds": [
+        217,
+        59,
+        475,
+        648
+      ],
+      "sourceFrame": 125
+    },
+    {
+      "file": "run-23.png",
+      "timeSeconds": 0.88,
+      "rootX": 662.3330795959901,
+      "bounds": [
+        192,
+        54,
+        481,
+        647
+      ],
+      "sourceFrame": 126
+    },
+    {
+      "file": "run-24.png",
+      "timeSeconds": 0.92,
+      "rootX": 692.7764256313567,
+      "bounds": [
+        174,
+        48,
+        486,
+        646
+      ],
+      "sourceFrame": 127
+    },
+    {
+      "file": "run-25.png",
+      "timeSeconds": 0.96,
+      "rootX": 723.2491018374035,
+      "bounds": [
+        156,
+        44,
+        489,
+        644
+      ],
+      "sourceFrame": 128
+    },
+    {
+      "file": "run-26.png",
+      "timeSeconds": 1.0,
+      "rootX": 753.7511082141307,
+      "bounds": [
+        142,
+        40,
+        503,
+        630
+      ],
+      "sourceFrame": 129
+    },
+    {
+      "file": "run-27.png",
+      "timeSeconds": 1.04,
+      "rootX": 784.2824447615378,
+      "bounds": [
+        128,
+        38,
+        511,
+        617
+      ],
+      "sourceFrame": 130
+    },
+    {
+      "file": "run-28.png",
+      "timeSeconds": 1.08,
+      "rootX": 814.8431114796249,
+      "bounds": [
+        120,
+        37,
+        535,
+        623
+      ],
+      "sourceFrame": 131
+    },
+    {
+      "file": "run-29.png",
+      "timeSeconds": 1.12,
+      "rootX": 845.4331083683924,
+      "bounds": [
+        116,
+        38,
+        549,
+        622
+      ],
+      "sourceFrame": 132
+    },
+    {
+      "file": "run-30.png",
+      "timeSeconds": 1.16,
+      "rootX": 876.0524354278398,
+      "bounds": [
+        119,
+        41,
+        552,
+        622
+      ],
+      "sourceFrame": 133
+    },
+    {
+      "file": "run-31.png",
+      "timeSeconds": 1.2,
+      "rootX": 906.7010926579674,
+      "bounds": [
+        122,
+        44,
+        544,
+        621
+      ],
+      "sourceFrame": 134
+    },
+    {
+      "file": "run-32.png",
+      "timeSeconds": 1.24,
+      "rootX": 937.3790800587753,
+      "bounds": [
+        131,
+        50,
+        527,
+        647
+      ],
+      "sourceFrame": 135
+    },
+    {
+      "file": "run-33.png",
+      "timeSeconds": 1.28,
+      "rootX": 968.086397630263,
+      "bounds": [
+        145,
+        56,
+        509,
+        657
+      ],
+      "sourceFrame": 136
+    },
+    {
+      "file": "run-34.png",
+      "timeSeconds": 1.32,
+      "rootX": 998.8230453724311,
+      "bounds": [
+        158,
+        60,
+        481,
+        658
+      ],
+      "sourceFrame": 137
+    }
+  ]
+}

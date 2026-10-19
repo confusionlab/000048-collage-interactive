@@ -1,0 +1,75 @@
+{
+  "name": "The Runner",
+  "fps": 6,
+  "loop": true,
+  "width": 512,
+  "height": 512,
+  "format": "RGBA PNG",
+  "pivot": [
+    0.478515625,
+    0.4921875
+  ],
+  "direction": "right",
+  "frames": [
+    {
+      "file": "run-01.png",
+      "durationMs": 166.66666666666666,
+      "bounds": [
+        81,
+        78,
+        462,
+        423
+      ]
+    },
+    {
+      "file": "run-02.png",
+      "durationMs": 166.66666666666666,
+      "bounds": [
+        173,
+        65,
+        382,
+        434
+      ]
+    },
+    {
+      "file": "run-03.png",
+      "durationMs": 166.66666666666666,
+      "bounds": [
+        81,
+        70,
+        390,
+        439
+      ]
+    },
+    {
+      "file": "run-04.png",
+      "durationMs": 166.66666666666666,
+      "bounds": [
+        62,
+        77,
+        446,
+        439
+      ]
+    },
+    {
+      "file": "run-05.png",
+      "durationMs": 166.66666666666666,
+      "bounds": [
+        161,
+        75,
+        376,
+        440
+      ]
+    },
+    {
+      "file": "run-06.png",
+      "durationMs": 166.66666666666666,
+      "bounds": [
+        95,
+        68,
+        394,
+        448
+      ]
+    }
+  ]
+}

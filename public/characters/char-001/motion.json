@@ -1,0 +1,10 @@
+{
+  "id": "char-001",
+  "status": "awaiting-video",
+  "reference": "/characters/char-001/reference-sheet.webp",
+  "width": 512,
+  "height": 1024,
+  "defaultFps": 6,
+  "initial": "stand",
+  "clips": {}
+}

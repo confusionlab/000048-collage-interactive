@@ -1,0 +1,12 @@
+Use case: photorealistic-natural. Asset type: a single running animation sprite contact sheet, 6 consecutive photographic cutout frames, 3 columns by 2 rows in exact equal cells. Output landscape 3072x2048 if possible.
+Reference image is STYLE AND WARDROBE reference: grainy black-and-white analog photograph of a young adult man, curly dark hair, black long sleeved knit shirt, loose black trousers and dark leather shoes, photographed side-on running toward the RIGHT.
+Create a coherent biomechanically plausible FULL RUN CYCLE, same man in every cell, same camera side-on profile, same scale, same lighting, same outfit, same head size. He always faces RIGHT. Sequence read left to right top then bottom:
+1 right leg forward extended heel preparing contact, left leg back folded, left arm forward.
+2 right foot planted beneath body, knee compressing, left knee passes forward, opposite arms.
+3 right foot pushing back and off ground, left knee raised forward.
+4 left leg forward extended heel preparing contact, right leg back folded, right arm forward.
+5 left foot planted beneath body, knee compressing, right knee passes forward, opposite arms.
+6 left foot pushing back and off ground, right knee raised forward, ready to loop into frame 1.
+Lean torso forward naturally, distinct changing silhouettes, coordinated counter-swinging arms. Capture authentic running not walking or six repeated leaps. Full body entirely visible in every cell. Center pelvis at same x within each cell. Fixed ground baseline near 90% cell height, modest natural vertical bob. Leave generous clear gaps and margins, nothing touching cell boundaries.
+Medium: absolutely photoreal analog 35mm Tri-X pushed to ISO 1600, coarse silver grain in skin and clothing, soft imperfect vintage lens, slight motion smearing on shoes, rich charcoal clothes with visible fabric folds, rough naturally scissor-cut silhouette with very thin irregular off-white photographic paper edge. NOT illustration, NOT drawing, NOT 3D render, NOT glossy studio photography.
+Background: genuine transparent alpha everywhere outside each human cutout including spaces between arms and torso and between legs. No floor, no shadows, no rectangles, no contact sheet borders, no text, no frame numbers, no checkerboard baked into image. If transparency cannot be produced, use completely flat pure white #FFFFFF background with no gradients, no shadows and no texture outside silhouette, for subsequent background extraction.

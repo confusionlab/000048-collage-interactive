@@ -1,0 +1,11 @@
+{
+  "id": "walk-left",
+  "model": "fal-ai/kling-video/o3/pro/reference-to-video",
+  "fingerprint": "d8f3fea1fd2ed0a915eaf2b5868632312d692397fd39a51c5b57bab2236388b8",
+  "durationSeconds": 5,
+  "identity": "assets/characters/char-001/references/identity-original.png",
+  "start": "assets/characters/char-001/jobs/walk-left/start.png",
+  "end": "assets/characters/char-001/jobs/walk-left/end.png",
+  "prompt": "One continuous shot of the exact man in @Image1. Preserve his facial profile, short black hair, black leather jacket over a black shirt, very wide black trousers and black leather shoes throughout. Detailed natural face, coordinated anatomy, restrained photographic texture. Fixed camera and lens, full body visible with generous margins, plain off-white background, constant scale and soft light. No cuts, zooms, outfit changes, face distortion or extra limbs. Do not add film damage or heavy grain. Walk naturally towards the left for several complete strides. Walking-in-place treadmill framing, with coherent backward stance-foot motion and natural heel contact, weight transfer, arm swing and jacket movement. Match the starting gait phase again at the ending frame. Do not freeze between steps.",
+  "status": "planned"
+}
